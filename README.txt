@@ -1,0 +1,2 @@
+JOE'S MOBILE AUTO DETAILING - VERSION 7
+Upload index.html, header-logo.png and logo.png to your existing GitHub Pages publishing folder. Retain existing CNAME and other site configuration. The official Square booking embed script is included, with a direct booking link as backup. Test the widget on the deployed HTTPS website; local previews may block external scripts. No live changes have been made.
